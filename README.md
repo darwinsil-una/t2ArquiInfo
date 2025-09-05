@@ -1,23 +1,26 @@
-
 # Nuxt Laptops Site
 
-## Cómo ejecutar
-1. Asegúrate de tener Node 18+.
-2. En una terminal, ve a esta carpeta y ejecuta:
-   ```bash
-   npm install
-   npm run dev
-   ```
-3. Abre `http://localhost:3000`.
+## Requisitos
 
-Este proyecto usa **@nuxt/content** para leer los archivos Markdown ubicados en `content/laptops/*.md`, generados automáticamente desde `Laptops.csv`.
+- Node.js 18 o superior
+- Python 3.9+ con la librería **pandas**
 
-## Estructura de navegación
-- **/brand** → índice por marca → `/brand/DELL`, etc.
-- **/os** → índice por sistema operativo → `/os/Windows 11`, etc.
-- **/screen** → índice por tamaño (cm) → `/screen/39.6`, etc.
-- **/processor** → índice por procesador → `/processor/Intel Core i7`, etc.
-- Documentos individuales de equipo: `/laptops/<slug>` (por ejemplo, `/laptops/dell-xps-13`).
+## Instala pandas si no lo tienes
 
-## Regenerar Markdown desde CSV
-Puedes usar `scripts_generate_markdown.py` como referencia para volver a generar los `.md` a partir del CSV.
+python -m pip install pandas
+
+## Cómo ejecutar en desarrollo
+
+## Entra a la carpeta del proyecto
+
+## Instala dependencias
+
+npm install
+
+## Genera los Markdown desde el CSV y arranca el servidor
+
+npm run dev
+
+Abre http://localhost:3000
+
+## El script scripts_generate_markdown.py leerá Laptops.csv y creará los archivos .md en content/laptops/
