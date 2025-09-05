@@ -1,0 +1,16 @@
+{
+  "name": "nuxt-laptops-site",
+  "private": true,
+  "scripts": {
+    "predev": "python scripts_generate_markdown.py --csv Laptops.csv --out content/laptops",
+    "prebuild": "python scripts_generate_markdown.py --csv Laptops.csv --out content/laptops --force",
+    "dev": "nuxt dev",
+    "build": "nuxt build",
+    "preview": "nuxt preview",
+    "start": "node .output/server/index.mjs"
+  },
+  "dependencies": {
+    "nuxt": "^4.1.0",
+    "@nuxt/content": "^2.13.0"
+  }
+}
