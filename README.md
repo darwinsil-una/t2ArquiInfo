@@ -1,4 +1,6 @@
-# Nuxt Laptops Site
+# Nuxt Laptops Site en netlify
+
+https://sparkly-jelly-c7beb1.netlify.app/
 
 ## Requisitos
 
